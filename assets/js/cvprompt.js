@@ -68,7 +68,7 @@ function addCTA(resultDiv) {
     const ctaDiv = document.createElement("div");
     ctaDiv.className = "cta";
     ctaDiv.innerHTML = '<div><a href="https://www.linkedin.com/in/olivier-petit-97737a108">Do you have a project? Let\'s talk about it! 👋</a></div>\
-    <div><a href="https://drive.google.com/file/d/1-lpViICYxFEH-VZEnSlDbO3YdWeueHsn/view?usp=sharing" target="_blank">See my resume in PDF</a></div>';
+    <div><a href="https://cvdesignr.com/p/RBGwWBAWYjZ2G8j" target="_blank">See my resume in PDF</a></div>';
     resultDiv.appendChild(ctaDiv);
 }
 
